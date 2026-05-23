@@ -1,0 +1,30 @@
+.first-class {
+    background-color: lightgreen;
+    color: brown;
+    font-size: larger;
+    font-weight: 100;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 20px;
+    border: 10px solid red;
+}
+
+
+.second-class {
+    background-color: lightpink;
+    color: red;
+    font-size: larger;
+    font-weight: 100;
+    ;
+}
+
+.third-class {
+    background-color: lightyellow;
+    color: orange;
+    font-size: larger;
+    font-weight: 100;
+    ;
+}

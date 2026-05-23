@@ -1,0 +1,37 @@
+.dogphoto {
+    border: 10px solid red;
+    border-radius: 10px;
+    width: 280px;
+    height: auto;
+    margin-bottom: 50px;
+    object-fit: cover;
+}
+
+.photo {
+    border: 10px solid purple;
+    border-radius: 10px;
+    width: 220px;
+    height: auto;
+    margin-bottom: 50px;
+    object-fit: cover;
+}
+
+.dog {
+    border: 10px solid blue;
+    border-radius: 10px;
+    width: 270px;
+    height: auto;
+    margin-bottom: 50px;
+}
+
+.container {
+    background-color: rgb(42, 247, 35);
+    color: saddlebrown;
+    font-style: italic;
+    font-weight: 100px;
+    margin-top: 50px;
+    margin-right: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+}

@@ -1,0 +1,26 @@
+.container {
+    font-style: italic;
+    font-size: medium;
+    margin-bottom: 30px;
+}
+
+.airline {
+    margin-bottom: 20px;
+}
+
+.jet {
+    margin-bottom: 20px;
+}
+
+.sky {
+    margin-bottom: 20px;
+}
+
+.header {
+    background-color: lightslategray;
+    padding: 20px;
+    text-align: center;
+    font-style: initial;
+    font-weight: 300;
+    color: white;
+}

@@ -1,0 +1,41 @@
+.header{
+    background-color: lightskyblue;
+    font-size: larger;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    display: grid;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-color: ghostwhite;
+}
+.mission{
+    background-color: lightcoral;
+    font-size: larger;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    display: grid;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-color: ghostwhite;
+}
+.vision{
+    background-color: lightseagreen;
+    font-size: larger;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    display: grid;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-color: ghostwhite;
+}
+.courses{
+    color:purple;
+    font-size: medium;
+    font-weight: bold;
+}
+.select{
+    background-color: lightgreen;
+}
